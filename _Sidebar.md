@@ -1,6 +1,6 @@
 ## **Concept**
 
-* :+1: [Ideas & Concepts](https://github.com/Nowyme/BlockTechgenius/wiki/Ideas-&-Concept)
+* :+1: [Ideas & Concepts](https://github.com/Nowyme/tech-track-22-23/wiki/Ideas-&-concept)
 
 * :busts_in_silhouette: [Target Audience](https://github.com/Nowyme/BlockTechgenius/wiki/Target-&-Audience)
 
