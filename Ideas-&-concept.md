@@ -1,5 +1,5 @@
 ## Het project
-Bij dit project is de bedoeling om een matching applicatie te bouwen. Dit hoeft niet perse mensen te matchen maar het kan ook restaurant of andere leuke dingen. Het is zo dat je niet alle functionaliteiten hoeft uit te werken maar dat 1 functionaliteit werkt. Hieronder en verder in mijn wiki houd ik alle processen bij wat ik allemaal heb gedaan om mijn applicatie te bouwen.
+Bij dit project is de bedoeling om een datavisualisatie te realiseren met behulp van datasheets. Dit moeten wij vertalen naar een begrijpelijke en interactieve ontwerp waarbij je de applicatie met HTML,CSS en JS bouwt. 
 
 ## Ideeën concepten
 Ik ben eerst gaan brainstormen welke leuke concepten ik wil gaan maken. 
