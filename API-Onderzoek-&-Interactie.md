@@ -1,1 +1,2 @@
-test
+## API
+Ik heb op het internet gezocht voor F1 API en ik kwam gelijk bij [Ergast Developer API](http://ergast.com/mrd/). Bij de meeste website gebruiken ze dit API waarbij je verschillende data kan gebruiken van formula 1 van alle jaren. 
