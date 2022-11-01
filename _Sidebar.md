@@ -3,7 +3,7 @@
 * :+1: [Ideas & Concepts](https://github.com/Nowyme/tech-track-22-23/wiki/Ideas-&-concept)
 
 
-* :bookmark: [Requirements](https://github.com/Nowyme/BlockTechgenius/wiki/Requirements)
+* :Research: [https://github.com/Nowyme/tech-track-22-23/wiki/_new)
 
 * :pencil2: [Design & Styling](https://github.com/Nowyme/BlockTechgenius/wiki/Design-&-Styling)
 
