@@ -2,9 +2,6 @@
 
 * :+1: [Ideas & Concepts](https://github.com/Nowyme/tech-track-22-23/wiki/Ideas-&-concept)
 
-* :busts_in_silhouette: [Target Audience](https://github.com/Nowyme/BlockTechgenius/wiki/Target-&-Audience)
-
-* :cop: [Job Stories](https://github.com/Nowyme/BlockTechgenius/wiki/Job-Stories)
 
 * :bookmark: [Requirements](https://github.com/Nowyme/BlockTechgenius/wiki/Requirements)
 
