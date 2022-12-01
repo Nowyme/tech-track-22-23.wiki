@@ -13,7 +13,7 @@
 
 * :capital_abcd: [Fetch](https://github.com/Nowyme/tech-track-22-23/wiki/fetch)
 
-* :unlock: [Deployment](https://github.com/Nowyme/BlockTechgenius/wiki/Deployment)
+* :unlock: [Deployment](https://github.com/Nowyme/tech-track-22-23/wiki/Deployment)
 
 ## **Server-side**
 
