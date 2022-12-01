@@ -17,7 +17,7 @@
 
 ## **Client-side**
 
-* :arrow_up_down: [Map](https://github.com/Nowyme/BlockTechgenius/wiki/Progressive-Enhancement)
+* :arrow_up_down: [Map](https://github.com/Nowyme/tech-track-22-23/wiki/map)
 
 * :globe_with_meridians: [Barchart](https://github.com/Nowyme/BlockTechgenius/wiki/API's-research)
 
