@@ -15,19 +15,11 @@
 
 * :unlock: [Deployment](https://github.com/Nowyme/tech-track-22-23/wiki/Deployment)
 
-## **Server-side**
-
-* :rocket: [Templating engine](https://github.com/Nowyme/BlockTechgenius/wiki/Templating-engine)
-
-* :computer: [Application Structure](https://github.com/Nowyme/BlockTechgenius/wiki/Application-Structure)
-
-* :floppy_disk: [Database Structure](https://github.com/Nowyme/BlockTechgenius/wiki/Database-Structure)
-
 ## **Client-side**
 
-* :arrow_up_down: [Progressive Enhancement](https://github.com/Nowyme/BlockTechgenius/wiki/Progressive-Enhancement)
+* :arrow_up_down: [Map](https://github.com/Nowyme/BlockTechgenius/wiki/Progressive-Enhancement)
 
-* :globe_with_meridians: [API's research](https://github.com/Nowyme/BlockTechgenius/wiki/API's-research)
+* :globe_with_meridians: [Barchart](https://github.com/Nowyme/BlockTechgenius/wiki/API's-research)
 
 * :desktop_computer: [Client-side Component](https://github.com/Nowyme/BlockTechgenius/wiki/Client-side-Component)
 
