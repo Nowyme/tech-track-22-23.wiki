@@ -19,7 +19,7 @@
 
 * :arrow_up_down: [Map](https://github.com/Nowyme/tech-track-22-23/wiki/map)
 
-* :globe_with_meridians: [Barchart](https://github.com/Nowyme/BlockTechgenius/wiki/API's-research)
+* :globe_with_meridians: [Barchart](https://github.com/Nowyme/tech-track-22-23/wiki/barchart)
 
 * :desktop_computer: [Client-side Component](https://github.com/Nowyme/BlockTechgenius/wiki/Client-side-Component)
 
