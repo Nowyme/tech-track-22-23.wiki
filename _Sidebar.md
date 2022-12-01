@@ -11,11 +11,7 @@
 
 ## **Configuration**
 
-* :twisted_rightwards_arrows: [Version Control](https://github.com/Nowyme/BlockTechgenius/wiki/Version-Control)
-
-* :gear: [Local Dev Environment](https://github.com/Nowyme/BlockTechgenius/wiki/Local-Dev-Environment)
-
-* :capital_abcd: [Linters and Standards](https://github.com/Nowyme/BlockTechgenius/wiki/Linters-and-Standards)
+* :capital_abcd: [Fetch](https://github.com/Nowyme/BlockTechgenius/wiki/Linters-and-Standards)
 
 * :unlock: [Deployment](https://github.com/Nowyme/BlockTechgenius/wiki/Deployment)
 
