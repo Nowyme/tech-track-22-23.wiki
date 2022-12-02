@@ -28,6 +28,5 @@
 
 *  :interrobang: [Proces](https://github.com/Nowyme/tech-track-22-23/wiki/proces)
 
-*  :interrobang: [Reflection](https://github.com/Nowyme/BlockTechgenius/wiki/Proces)
+*  :interrobang: [Reflection](https://github.com/Nowyme/tech-track-22-23/wiki/reflectie)
 
-* :open_file_folder: [Resoures](https://github.com/Nowyme/BlockTechgenius/wiki/Resources)
