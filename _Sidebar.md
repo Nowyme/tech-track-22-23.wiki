@@ -26,7 +26,7 @@
 
 *  :interrobang: [Sketchnote](https://github.com/Nowyme/tech-track-22-23/wiki/Sketchnote)
 
-*  :interrobang: [Proces](https://github.com/Nowyme/BlockTechgenius/wiki/Proces)
+*  :interrobang: [Proces](https://github.com/Nowyme/tech-track-22-23/wiki/proces)
 
 *  :interrobang: [Reflection](https://github.com/Nowyme/BlockTechgenius/wiki/Proces)
 
