@@ -3,7 +3,7 @@
 * :+1: [Ideas & Concepts](https://github.com/Nowyme/tech-track-22-23/wiki/Ideas-&-concept)
 
 
-* [Research](https://github.com/Nowyme/tech-track-22-23/wiki/API-Onderzoek-&-Interactie)
+* 🐇 : [Research](https://github.com/Nowyme/tech-track-22-23/wiki/API-Onderzoek-&-Interactie)
 
 * :pencil2: [Design & Styling](https://github.com/Nowyme/tech-track-22-23/wiki/Design-&-Styling)
 
@@ -13,20 +13,20 @@
 
 * :capital_abcd: [Fetch](https://github.com/Nowyme/tech-track-22-23/wiki/fetch)
 
-* :unlock: [Deployment](https://github.com/Nowyme/tech-track-22-23/wiki/Deployment)
+* 🛫 : [Deployment](https://github.com/Nowyme/tech-track-22-23/wiki/Deployment)
 
 ## **Client-side**
 
-* :arrow_up_down: [Map](https://github.com/Nowyme/tech-track-22-23/wiki/map)
+* 🗺️ : [Map](https://github.com/Nowyme/tech-track-22-23/wiki/map)
 
-* :globe_with_meridians: [Barchart](https://github.com/Nowyme/tech-track-22-23/wiki/barchart)
+* 📊 : [Barchart](https://github.com/Nowyme/tech-track-22-23/wiki/barchart)
 
 
 ## **Meta**
 
-*  :interrobang: [Sketchnote](https://github.com/Nowyme/tech-track-22-23/wiki/Sketchnote)
+*  🗒️ : [Sketchnote](https://github.com/Nowyme/tech-track-22-23/wiki/Sketchnote)
 
-*  :interrobang: [Proces](https://github.com/Nowyme/tech-track-22-23/wiki/proces)
+*  ♻️ : [Proces](https://github.com/Nowyme/tech-track-22-23/wiki/proces)
 
-*  :interrobang: [Reflection](https://github.com/Nowyme/tech-track-22-23/wiki/reflectie)
+*  🧑‍💻 : [Reflection](https://github.com/Nowyme/tech-track-22-23/wiki/reflectie)
 
